@@ -1,0 +1,132 @@
+#match { overflow: clip; --sheet: #fffefa; text-align: center }
+#match button { font: inherit; color: inherit; border: 0; background: none; padding: 0; cursor: pointer; touch-action: manipulation }
+#match .button { font: 600 1rem/1.5 Inter, sans-serif; background: var(--petrol); color: white; padding: .95rem 1.65rem; border: 1px solid var(--petrol) }
+#match .button:hover { background: var(--ink) }
+#match :is(h1,h2):focus { outline: none }
+#match .stage {
+  display: flex; flex-direction: column; align-items: center; justify-content: center;
+  min-height: 100svh; min-height: 100dvh; padding-block: 2rem 3rem;
+}
+#match .script { font: 500 clamp(1.9rem, 3.2vw, 2.7rem)/1.1 var(--hand); color: var(--petrol); transform: rotate(-4deg); margin-bottom: .65rem }
+#match #welcome { gap: clamp(1.7rem, 5svh, 3.5rem); padding-block: 2rem 2.5rem }
+#match .intro svg, #match .collage svg, #match .controls svg, #share svg { fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round }
+#match h1 { font-size: clamp(2.35rem, 10.1vw, 3.6rem); line-height: 1.09; letter-spacing: -.045em }
+#match h1 em { display: table; position: relative; margin-inline: auto; white-space: nowrap }
+#match h1 svg { position: absolute; color: var(--yellow); width: 63%; bottom: -.24em; right: 0; stroke-width: 4 }
+#match .lead { text-wrap: balance; max-width: 28ch; margin: 1.55rem auto 1.35rem; font-size: 1.04rem; line-height: 1.55 }
+#match #start { width: min(100%, 19rem); gap: 1.1rem; font-size: 1.1rem }
+#match .collage { width: min(55vw, 28svh, 19rem); position: relative; aspect-ratio: .86; flex: none }
+#match .print {
+  position: absolute; inset: 0; background: var(--sheet); padding: 4%;
+  box-shadow: 0 6px 15px #472e181a, 0 1px 4px #472e1814;
+  border-radius: 2.5%; transform: rotate(4deg);
+}
+#match .print img { width: 100%; height: 85%; border-radius: 1.6%; display: block; object-fit: cover; object-position: 50% 65% }
+#match .rear { transform: translate(-24%, 3%) rotate(-14deg) scale(.93) }
+#match .middle { transform: translate(22%, 2%) rotate(16deg) scale(.93) }
+#match .middle img { object-position: center 70%; clip-path: inset(14% round 1%); transform: scale(1.38) }
+#match .front span { display: flex; gap: .35em; height: 18%; align-items: center; justify-content: center; font: 500 clamp(1.12rem, 5vw, 1.65rem)/1 var(--hand); color: var(--teal) }
+#match .front svg { width: 1.1em; stroke-width: 3; color: var(--gold); transform: rotate(-12deg) }
+#match .front::before {
+  content: ""; position: absolute; width: 42%; height: 10%; left: 28%; top: -4%;
+  transform: rotate(-11deg); background: #e4ce99c9;
+  clip-path: polygon(0 0,100% 1%,98% 20%,100% 33%,98% 49%,100% 71%,98% 80%,100% 100%,0 98%,2% 83%,0 65%,2% 49%,0 37%,2% 18%);
+}
+#match .rays { width: 21%; position: absolute; right: -25%; top: -9%; color: var(--gold); stroke-width: 6 !important }
+#match .question, #match #swipe { width: min(100% - 2.5rem, 28rem); margin: auto }
+#match .step { display: flex; align-items: center; gap: .9rem; width: 100%; font-size: .88rem; font-weight: 600; color: var(--teal) }
+#match .prev { font-size: 1.5rem; width: 44px; height: 44px; margin-left: -.6rem }
+#match progress { flex: 1; min-width: 0; height: 7px; background: var(--mint); border: none; border-radius: 10px; overflow: hidden; appearance: none; accent-color: var(--petrol) }
+#match progress::-webkit-progress-bar { background: var(--mint) }
+#match progress::-webkit-progress-value { background: var(--petrol); border-radius: 10px; transition: width .2s }
+#match h2 { font-size: clamp(2rem, 7.6vw, 2.55rem); margin: 1.25rem 0 2rem }
+#match .options { display: grid; width: 100%; gap: .85rem }
+#match .options button {
+  display: flex; align-items: center; gap: 1.1rem; padding: 1rem 1.2rem; min-height: 76px;
+  background: var(--sheet); border: 1px solid #d6d8cb; border-radius: 1.1rem; font-weight: 600; text-align: left;
+}
+#match .options button > :last-child { margin-left: auto; font-size: 1.7rem; font-weight: 400; color: var(--teal); line-height: 1 }
+#match .options .icon, #match .coins { width: 2.7rem; height: 2.7rem; display: grid; place-items: center; border-radius: 50%; background: var(--mint); color: var(--petrol) }
+#match .options .icon svg { width: 55%; height: 55% }
+#match .coins { font-size: .83rem }
+#match .options button:nth-child(2) :is(.icon,.coins) { background: #fae3d7; color: #97462f }
+#match .options button:nth-child(3) :is(.icon,.coins) { background: #ffedbe; color: #875713 }
+#match .paint { display: flex; width: 3.4rem; isolation: isolate; transform: rotate(-12deg) }
+#match .paint i { flex: 1; height: 2rem; border-radius: 55% 40% 60% 48%; mix-blend-mode: multiply; background: var(--a); transform: rotate(28deg) }
+#match .paint i + i { margin-left: -.45rem; background: var(--b) }
+#match .paint i:last-child { background: var(--c) }
+#match .schlicht { --a: #d3cbba; --b: #a4b9b7; --c: #366370 }
+#match .bunt { --a: #fbbc21; --b: #ed8893; --c: #6facc5 }
+#match .natur { --a: #b7c88c; --b: #709b86; --c: #daa672 }
+#match .kreativ { --a: #9964a9; --b: #f7985e; --c: #32adb1 }
+#match #swipe { padding-block: 1rem 1.4rem; width: min(100% - 3rem, 24rem, max(17rem, 47svh)) }
+#swipe h2 { margin: .25rem auto 1.5rem; font-size: 2rem }
+#match .stack { position: relative; width: 100%; isolation: isolate }
+#match .stack::before, #match .stack::after { content: ""; position: absolute; inset: 0; background: var(--sage); border-radius: 1.2rem; transform: rotate(-4deg); z-index: -1 }
+#match .stack::after { transform: rotate(3deg); background: #ebd7a7 }
+#match .card, #match .matches article { background: var(--sheet); padding: .7rem; border-radius: 1.2rem; box-shadow: 0 3px 14px #392b1512; text-align: left }
+#match .card { position: relative; touch-action: pan-y pinch-zoom; user-select: none; -webkit-user-select: none; cursor: grab; transform-origin: 50% 110%; -webkit-touch-callout: none }
+#match .card:active { cursor: grabbing }
+#match .card img, #match .matches img { display: block; width: 100%; aspect-ratio: 1; object-fit: cover; object-position: center 63%; border-radius: .75rem; background: var(--mint); pointer-events: none }
+#match img.failed { object-fit: contain; padding: 12%; background: var(--mint) }
+#match .caption { display: flex; align-items: center; justify-content: space-between; gap: .4rem; padding: .9rem .35rem .3rem }
+#match h3 { font-size: clamp(1.25rem, 5.7vw, 1.55rem) }
+#match .caption span { font-size: 1.08rem; color: var(--petrol); white-space: nowrap; font-weight: 600 }
+#match .stamp { position: absolute; top: 8%; width: 4rem; height: 4rem; display: grid; place-content: center; border-radius: 50%; background: var(--sheet); opacity: 0; font-size: 2rem; color: var(--petrol) }
+#match .yes { left: 8% }
+#match .no { right: 8%; font-size: 3rem; color: #a84937 }
+#match .controls { display: flex; width: 94%; justify-content: space-between; margin-block: 1.5rem .7rem; align-items: end }
+#match .controls button { display: grid; justify-items: center; gap: .3rem; width: 32%; font-size: .82rem; font-weight: 600 }
+#match .controls button > span {
+  width: 4rem; height: 4rem; display: grid; place-items: center; border-radius: 50%;
+  font-size: 2.7rem; font-weight: 400; line-height: 1; background: var(--sheet); color: #a84937; border: 1px solid #e8c9ba;
+}
+#match #like > span { color: white; background: var(--petrol); font-size: 1.45rem; border: 0 }
+#match #undo > span { width: 3rem; height: 3rem; background: transparent; border-color: var(--sage); color: var(--teal) }
+#match button:disabled { opacity: .48; cursor: default }
+#match .hint, #match .demo, #match [role=status] { font-size: .81rem; color: var(--muted) }
+#match .demo { margin-top: 1rem }
+#match #swipe .demo { margin-top: .2rem }
+@media (pointer: coarse) { #match .hint span { display: none } }
+#match #results { padding-top: 3rem }
+#results h2 { margin: .5rem 0 1rem; font-size: clamp(2rem, 5vw, 3rem) }
+#match .matches { display: flex; justify-content: center; flex-wrap: wrap; gap: 1.4rem; width: 100%; margin-top: 1rem; align-items: flex-start }
+#match .matches article { width: min(100%, 23rem) }
+#match .reason { display: block; margin: .2rem .45rem; font: 500 1.4rem/1.1 var(--hand); color: var(--petrol) }
+#match .matches :is(p,details) { margin: .6rem .45rem 0; font-size: .94rem }
+#match .matches article > p { margin-top: .45rem }
+#match .matches details { border: 0; border-top: 1px solid var(--mint) }
+#match .matches summary { justify-content: flex-start; gap: .5rem; color: var(--petrol); padding: .6rem 0 .1rem }
+#match .matches summary::after { margin-left: auto }
+#match .examples { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(125px, 100%), 1fr)); gap: .4rem }
+#match .examples img { min-width: 0; max-width: 100% }
+#match #summary { max-width: 46ch; text-wrap: balance; color: var(--muted) }
+#match #share { width: min(100%, 18rem); margin-block: 1.5rem .65rem; padding-inline: .8rem }
+#match .replay { display: flex; justify-content: center; flex-wrap: wrap }
+#match .text { font-size: .91rem; padding: .75rem; text-decoration: underline; text-underline-offset: .25em; color: var(--teal) }
+@media (hover: hover) {
+  #match .options button:hover { border-color: var(--petrol); background: var(--mint) }
+  #match .controls button:enabled:hover { transform: translateY(-2px) }
+}
+@media (min-width: 820px) {
+  #match #welcome { flex-direction: row-reverse; gap: 0; justify-content: space-between; width: min(100% - 7rem, 1120px) }
+  #match .intro { text-align: left; width: 51% }
+  #match .intro .script { transform-origin: left bottom; margin-bottom: 1.1rem }
+  #match h1 { font-size: clamp(2.7rem, 5.5vw, 4.65rem) }
+  #match h1 em, #match .lead { margin-inline: 0 }
+  #match .lead { font-size: 1.22rem; margin-block: 2.2rem 1.8rem; max-width: 30ch }
+  #match #start { width: 14rem }
+  #match .collage { width: 30%; margin-right: 10% }
+  #match .matches article { width: calc((100% - 2.8rem) / 3) }
+}
+@media (max-height: 720px) and (max-width: 819px) {
+  #match #welcome { padding-block: 1.6rem; gap: 1.5rem }
+  #match .lead { margin-block: 1.1rem }
+  #match #swipe { width: min(100% - 3rem, max(17rem, 43svh)); padding-block: .4rem 1rem }
+  #swipe h2 { font-size: 1.65rem; margin: 0 auto .8rem }
+  #match .controls { margin-block: 1rem .25rem }
+}
+@media (prefers-reduced-motion: reduce) {
+  #match * { transition: none }
+  #match progress::-webkit-progress-value { transition: none }
+}

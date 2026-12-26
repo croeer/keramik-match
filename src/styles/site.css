@@ -1,0 +1,69 @@
+:root {
+  /* RAL 9002 und 5025 aus der Vorlage, Petrol und Salbei aus dem Logo */
+  --paper: #f0eee7;
+  --cream: color-mix(in srgb, var(--paper) 32%, #fffbf3);
+  --petrol: #1c697d;
+  --teal: #3e6b6e;
+  --sage: #b0c5bd;
+  --gold: #ce9429;
+  --yellow: #fdbd19;
+  --hand: "Caveat", cursive;
+  --ink: color-mix(in srgb, var(--teal) 58%, black);
+  --muted: color-mix(in srgb, var(--ink) 57%, #908870);
+  --mint: color-mix(in srgb, var(--sage) 25%, var(--paper));
+  --line: #c2c0b9;
+  --gutter: clamp(1.25rem, 5vw, 3rem);
+  --space: clamp(1.75rem, 5vw, 4rem);
+  --display: "Playfair Display", Georgia, serif;
+}
+
+* { box-sizing: border-box }
+body, h1, h2, h3, p, dl, dd, figure, ol { margin: 0 }
+body {
+  min-height: 100svh;
+  background: var(--cream);
+  color: var(--ink);
+  font: 400 1rem/1.6 Inter, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  display: flex;
+  flex-direction: column;
+  overflow-wrap: anywhere;
+}
+main { flex: 1; min-width: 0 }
+h1, h2, h3 {
+  font: 600 clamp(1.45rem, 3vw, 2rem)/1.18 var(--display);
+  text-wrap: balance;
+  letter-spacing: -.035em;
+}
+h1 { font-size: clamp(2rem, 7vw, 3rem) }
+em { color: var(--teal); font-weight: 500 }
+a { color: var(--petrol); text-underline-offset: .23em }
+a:hover { color: var(--ink) }
+a, summary { touch-action: manipulation }
+:focus-visible { outline: 2px solid var(--gold); outline-offset: 4px }
+[hidden] { display: none !important }
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 52px;
+  padding: .85rem 2rem;
+  gap: .7rem;
+  background: var(--petrol);
+  color: white;
+  border-radius: 2rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition: background .2s;
+}
+.button:hover { background: var(--ink); color: white }
+
+.icon { display: inline-flex; width: 1.18em; height: 1.18em; flex: none }
+.icon svg { width: 100%; height: 100% }
+.wrap { width: min(1160px, 100% - var(--gutter) * 2); margin-inline: auto }
+details { border-bottom: 1px solid var(--line) }
+summary { display: flex; justify-content: space-between; align-items: center; gap: .75rem; cursor: pointer; font-weight: 600; padding-block: 1rem; list-style: none }
+summary::-webkit-details-marker { display: none }
+summary::after { content: "+"; color: var(--teal); font-size: 1.4rem; line-height: 1; font-weight: 400 }
+details[open] summary::after { content: "−" }
+details p { padding-bottom: 1rem; max-width: 48ch }

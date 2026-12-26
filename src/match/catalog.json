@@ -1,0 +1,420 @@
+{
+  "demo": true,
+  "products": [
+    {
+      "id": "blumenteller",
+      "name": "Blumenteller",
+      "category": "Teller",
+      "price": 24,
+      "image": "/keramik-match/blumenteller.webp",
+      "inspiration": [
+        "/keramik-match/blumenteller-1.webp",
+        "/keramik-match/blumenteller-2.webp"
+      ],
+      "styles": [
+        "natur",
+        "kreativ"
+      ],
+      "difficulty": "mittel",
+      "gift": true,
+      "size": "M",
+      "available": true,
+      "popularity": 0.5,
+      "idea": "Lege drei Farbflächen an und zeichne feine Blüten darüber.",
+      "why": "Die breite Fläche lässt dir viel Platz für feine Blüten und große Farbkleckse."
+    },
+    {
+      "id": "herzbecher",
+      "name": "Herzbecher",
+      "category": "Becher",
+      "price": 18,
+      "image": "/keramik-match/herzbecher.webp",
+      "inspiration": [],
+      "styles": [
+        "schlicht",
+        "bunt"
+      ],
+      "difficulty": "leicht",
+      "gift": true,
+      "size": "S",
+      "available": true,
+      "popularity": 0.5,
+      "idea": "Klebe den oberen Rand ab und setze ein kleines Herz direkt auf die Farbkante.",
+      "why": "Ein winziges Herz setzt auf dem glatten Becher einen persönlichen Akzent."
+    },
+    {
+      "id": "pastellschale",
+      "name": "Pastellschale",
+      "category": "Schale",
+      "price": 20,
+      "image": "/keramik-match/pastellschale.webp",
+      "inspiration": [
+        "/keramik-match/pastellschale-1.webp",
+        "/keramik-match/pastellschale-2.webp"
+      ],
+      "styles": [
+        "schlicht",
+        "natur"
+      ],
+      "difficulty": "leicht",
+      "gift": false,
+      "size": "M",
+      "available": true,
+      "popularity": 0.5,
+      "idea": "Lass zwei Pastelltöne in der Mitte sanft ineinanderlaufen.",
+      "why": "Die runde Form bringt sanfte Farbverläufe besonders schön zur Geltung."
+    },
+    {
+      "id": "blatt",
+      "name": "Blattschälchen",
+      "category": "Schale",
+      "price": 15,
+      "image": "/keramik-match/blatt.webp",
+      "inspiration": [
+        "/keramik-match/blatt-1.webp"
+      ],
+      "styles": [
+        "natur",
+        "schlicht"
+      ],
+      "difficulty": "leicht",
+      "gift": true,
+      "size": "S",
+      "available": true,
+      "popularity": 0.5,
+      "idea": "Streiche Salbeigrün über das Blatt und lass die Adern hell.",
+      "why": "Die Blattadern geben dir ein feines Muster vor, dem du einfach folgen kannst."
+    },
+    {
+      "id": "katze",
+      "name": "Katzenteller",
+      "category": "Teller",
+      "price": 19,
+      "image": "/keramik-match/katze.webp",
+      "inspiration": [],
+      "styles": [
+        "bunt",
+        "kreativ"
+      ],
+      "difficulty": "mittel",
+      "gift": true,
+      "size": "S",
+      "available": true,
+      "popularity": 0.5,
+      "idea": "Gib deiner Katze mit schrägen Schnurrhaaren einen frechen Blick.",
+      "why": "Mit ein paar Strichen gibst du der Katze ihren ganz eigenen Gesichtsausdruck."
+    },
+    {
+      "id": "tasse",
+      "name": "Bergtasse",
+      "category": "Tasse",
+      "price": 29,
+      "image": "/keramik-match/tasse.webp",
+      "inspiration": [],
+      "styles": [
+        "natur",
+        "kreativ"
+      ],
+      "difficulty": "knifflig",
+      "gift": false,
+      "size": "L",
+      "available": true,
+      "popularity": 0.5,
+      "idea": "Male erst die hellen Berge, dann die dunklen Tannen im Vordergrund.",
+      "why": "Rund um die Tasse kannst du eine ganze Berglandschaft erzählen."
+    },
+    {
+      "id": "herzdose",
+      "name": "Herzdose",
+      "category": "Dose",
+      "price": 20,
+      "image": "/keramik-match/herzdose.webp",
+      "inspiration": [],
+      "styles": [
+        "schlicht",
+        "bunt"
+      ],
+      "difficulty": "leicht",
+      "gift": true,
+      "size": "S",
+      "available": true,
+      "popularity": 0.5,
+      "idea": "Verstecke einen kleinen Gruß auf der Innenseite des Deckels.",
+      "why": "Unter dem Deckel ist Platz für eine Botschaft, die erst beim Öffnen zu sehen ist."
+    },
+    {
+      "id": "eule",
+      "name": "Kleine Eule",
+      "category": "Figur",
+      "price": 16,
+      "image": "/keramik-match/eule.webp",
+      "inspiration": [],
+      "styles": [
+        "bunt",
+        "natur"
+      ],
+      "difficulty": "mittel",
+      "gift": true,
+      "size": "S",
+      "available": true,
+      "popularity": 0.5,
+      "idea": "Tupfe mit dem Pinselstiel kleine Federn auf den Bauch.",
+      "why": "Augen, Flügel und Federn kannst du in ganz unterschiedlichen Farben gestalten."
+    },
+    {
+      "id": "stern",
+      "name": "Sternschale",
+      "category": "Schale",
+      "price": 18,
+      "image": "/keramik-match/stern.webp",
+      "inspiration": [],
+      "styles": [
+        "bunt",
+        "kreativ"
+      ],
+      "difficulty": "mittel",
+      "gift": true,
+      "size": "S",
+      "available": true,
+      "popularity": 0.5,
+      "idea": "Ziehe eine feine Linie von Spitze zu Spitze und tupfe bunte Lichter darauf.",
+      "why": "Die fünf Spitzen eignen sich für ein Muster, das sich einmal im Kreis wiederholt."
+    },
+    {
+      "id": "fruehstueck",
+      "name": "Frühstücksteller",
+      "category": "Teller",
+      "price": 20,
+      "image": "/keramik-match/fruehstueck.webp",
+      "inspiration": [
+        "/keramik-match/fruehstueck-1.webp",
+        "/keramik-match/fruehstueck-2.webp"
+      ],
+      "styles": [
+        "schlicht",
+        "natur"
+      ],
+      "difficulty": "leicht",
+      "gift": false,
+      "size": "M",
+      "available": true,
+      "popularity": 0.5,
+      "idea": "Tauche eine Hälfte optisch in Grün und setze ein Herz an die Kante.",
+      "why": "Schon eine einzelne Farbkante macht den Teller zum Hingucker beim Frühstück."
+    },
+    {
+      "id": "konfetti",
+      "name": "Konfettibecher",
+      "category": "Becher",
+      "price": 20,
+      "image": "/keramik-match/konfetti.webp",
+      "inspiration": [],
+      "styles": [
+        "bunt",
+        "kreativ"
+      ],
+      "difficulty": "mittel",
+      "gift": false,
+      "size": "M",
+      "available": true,
+      "popularity": 0.5,
+      "idea": "Tupfe Punkt für Punkt einen Regenbogen rund um den Becher.",
+      "why": "Auf der hohen Becherwand kannst du Punktreihen in allen Farben ausprobieren."
+    },
+    {
+      "id": "kleine-schale",
+      "name": "Kleine Müslischale",
+      "category": "Schale",
+      "price": 19,
+      "image": "/keramik-match/kleine-schale.webp",
+      "inspiration": [
+        "/keramik-match/kleine-schale-1.webp"
+      ],
+      "styles": [
+        "natur",
+        "bunt"
+      ],
+      "difficulty": "leicht",
+      "gift": false,
+      "size": "S",
+      "available": true,
+      "popularity": 0.5,
+      "idea": "Lass eine Pusteblume aus der Mitte bis zum Rand fliegen.",
+      "why": "Eine kleine Blüte am Boden kommt mit dem letzten Löffel zum Vorschein."
+    },
+    {
+      "id": "butterdose",
+      "name": "Butterdose",
+      "category": "Dose",
+      "price": 39,
+      "image": "/keramik-match/butterdose.webp",
+      "inspiration": [
+        "/keramik-match/butterdose-1.webp",
+        "/keramik-match/butterdose-2.webp"
+      ],
+      "styles": [
+        "kreativ",
+        "bunt"
+      ],
+      "difficulty": "knifflig",
+      "gift": false,
+      "size": "L",
+      "available": true,
+      "popularity": 0.5,
+      "idea": "Zeichne ein Karomuster vor und fülle die Felder in deinen Lieblingsfarben.",
+      "why": "Die gewölbte Haube bietet dir Platz für ein Muster, das um die Ecken wandert."
+    },
+    {
+      "id": "schwein",
+      "name": "Sparschwein",
+      "category": "Figur",
+      "price": 28,
+      "image": "/keramik-match/schwein.webp",
+      "inspiration": [],
+      "styles": [
+        "schlicht",
+        "kreativ"
+      ],
+      "difficulty": "leicht",
+      "gift": true,
+      "size": "M",
+      "available": true,
+      "popularity": 0.5,
+      "idea": "Gib den Ohren einen rosa Farbverlauf und male ein Glückssymbol auf die Seite.",
+      "why": "Mit zart getönten Ohren bekommt das Schwein schon mit wenig Farbe Charakter."
+    },
+    {
+      "id": "servierplatte",
+      "name": "Servierplatte",
+      "category": "Platte",
+      "price": 32,
+      "image": "/keramik-match/servierplatte.webp",
+      "inspiration": [],
+      "styles": [
+        "kreativ",
+        "bunt"
+      ],
+      "difficulty": "mittel",
+      "gift": true,
+      "size": "L",
+      "available": true,
+      "popularity": 0.5,
+      "idea": "Wiederhole ein kleines Motiv schräg versetzt wie auf Geschenkpapier.",
+      "why": "Auf der langen Fläche kannst du dein eigenes kleines Muster entwickeln."
+    },
+    {
+      "id": "kuchen",
+      "name": "Kuchenplatte",
+      "category": "Platte",
+      "price": 42,
+      "image": "/keramik-match/kuchen.webp",
+      "inspiration": [],
+      "styles": [
+        "schlicht",
+        "bunt"
+      ],
+      "difficulty": "mittel",
+      "gift": false,
+      "size": "L",
+      "available": true,
+      "popularity": 0.5,
+      "idea": "Ziehe Sonnenstrahlen vom Griff bis zum Rand und ergänze feine Sprenkel.",
+      "why": "Der Griff in der Mitte ist der perfekte Ausgangspunkt für deine Sonnenstrahlen."
+    },
+    {
+      "id": "streuer",
+      "name": "Salz & Pfeffer",
+      "category": "Set",
+      "price": 26,
+      "image": "/keramik-match/streuer.webp",
+      "inspiration": [],
+      "styles": [
+        "natur",
+        "schlicht"
+      ],
+      "difficulty": "mittel",
+      "gift": true,
+      "size": "S",
+      "available": true,
+      "popularity": 0.5,
+      "idea": "Verteile eine Pusteblume auf beide Streuer, sodass sie zusammen ein Bild ergeben.",
+      "why": "Zwei kleine Streuer ergeben zusammen ein Bild, wenn du das Motiv aufteilst."
+    },
+    {
+      "id": "pasta",
+      "name": "Pastaschale",
+      "category": "Schale",
+      "price": 30,
+      "image": "/keramik-match/pasta.webp",
+      "inspiration": [],
+      "styles": [
+        "natur",
+        "kreativ"
+      ],
+      "difficulty": "leicht",
+      "gift": false,
+      "size": "L",
+      "available": true,
+      "popularity": 0.5,
+      "idea": "Kombiniere Sprenkel in drei Blautönen mit einem dunkelblauen Rand.",
+      "why": "Der breite Rand lässt dir viel Platz zum Experimentieren mit Farbspritzern."
+    },
+    {
+      "id": "dessert",
+      "name": "Dessertteller",
+      "category": "Teller",
+      "price": 17,
+      "image": "/keramik-match/dessert.webp",
+      "inspiration": [],
+      "styles": [
+        "bunt",
+        "kreativ"
+      ],
+      "difficulty": "leicht",
+      "gift": true,
+      "size": "S",
+      "available": true,
+      "popularity": 0.5,
+      "idea": "Ziehe feine Linien aus der Mitte und beende jede mit einem bunten Punkt.",
+      "why": "Auf dem flachen Teller kannst du bunte Punkte wie ein Feuerwerk anordnen."
+    },
+    {
+      "id": "liebling",
+      "name": "Lieblingsbecher",
+      "category": "Becher",
+      "price": 19,
+      "image": "/keramik-match/liebling.webp",
+      "inspiration": [],
+      "styles": [
+        "schlicht",
+        "natur"
+      ],
+      "difficulty": "leicht",
+      "gift": false,
+      "size": "M",
+      "available": true,
+      "popularity": 0.5,
+      "idea": "Spare einen weißen Streifen aus und fülle ihn mit feinen Punkten.",
+      "why": "Ein feines Punkteband reicht, um dem Becher eine ruhige Struktur zu geben."
+    },
+    {
+      "id": "tropfen",
+      "name": "Tropfenschale",
+      "category": "Schale",
+      "price": 20,
+      "image": "/keramik-match/tropfen.webp",
+      "inspiration": [],
+      "styles": [
+        "schlicht",
+        "kreativ"
+      ],
+      "difficulty": "leicht",
+      "gift": false,
+      "size": "M",
+      "available": true,
+      "popularity": 0.5,
+      "idea": "Tupfe Türkis mit einem Schwämmchen auf und lass den Rand etwas dunkler.",
+      "why": "Die geschwungene Form wirkt schon mit einer einzigen Glasurfarbe."
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Keramik Match",
+  "lang": "de",
+  "start_url": "/keramik-match/",
+  "scope": "/keramik-match/",
+  "display": "standalone",
+  "theme_color": "#faf7ef",
+  "background_color": "#faf7ef",
+  "icons": [
+    { "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml" }
+  ]
+}
